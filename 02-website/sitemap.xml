@@ -57,4 +57,9 @@
     <loc>https://www.reliefprosbooks.com/quickbooks-cleanup-cost</loc>
     <lastmod>2026-08-07</lastmod>
   </url>
+  <url>
+    <loc>https://www.reliefprosbooks.com/privacy</loc>
+    <lastmod>2026-09-05</lastmod>
+    <priority>0.2</priority>
+  </url>
 </urlset>

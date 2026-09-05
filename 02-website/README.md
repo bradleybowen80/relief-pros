@@ -18,6 +18,8 @@ and that pricing copy reflects ACH autodraft on the 1st, not invoicing.
 ## Index
 
 - index.html: the live site (reliefprosbooks.com)
+- privacy.html: privacy policy (/privacy), linked from every footer. Added 2026-09-05 for the Argus audit.
+- styles.css: the only stylesheet. No inline style attributes anywhere (the CSP forbids them); use the utility classes at the bottom of the file instead.
 - crm/index.html: private door to Relief Pros HQ at /crm. Noindex, linked from nowhere public. See [07-crm/DEPLOY.md](../07-crm/DEPLOY.md)
 
 ## Related

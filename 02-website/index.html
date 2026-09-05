@@ -156,9 +156,10 @@
 }
 </script>
 <link rel="icon" href="/logo.png">
-<link rel="stylesheet" href="/styles.css?v=2">
+<link rel="stylesheet" href="/styles.css?v=3">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header id="top">
   <div class="wrap nav">
@@ -175,6 +176,7 @@
     </div>
   </div>
 </header>
+<main id="main">
 
 <section class="hero">
   <div class="wrap">
@@ -198,11 +200,11 @@
   </div>
 </div>
 
-<section id="pricing" class="price" style="background:var(--soft);border-top:1px solid var(--line)">
+<section id="pricing" class="price bg-soft bt-line">
   <div class="wrap">
     <p class="eyebrow">Straightforward pricing</p>
     <h2>Exact prices, on the page. The way it should be.</h2>
-    <p class="lead" style="margin:0 auto">Most firms make you book a call to hear a number. Here's ours: priced by two things only, how many accounts we reconcile each month and how many transactions run through them.</p>
+    <p class="lead mx-auto">Most firms make you book a call to hear a number. Here's ours: priced by two things only, how many accounts we reconcile each month and how many transactions run through them.</p>
     <div class="tiers">
       <div class="tier">
         <h3>Essentials</h3>
@@ -243,7 +245,7 @@
     </div>
     <div class="addons">
       <h3>Add-ons, available on any plan</h3>
-      <div class="row" style="border-top:none">
+      <div class="row bt-0">
         <span><strong>Monthly Owner's Briefing</strong> &mdash; a 30-minute call on your numbers, what changed, and what to watch</span>
         <span class="price">$199/month</span>
       </div>
@@ -262,7 +264,7 @@
       <p>For scale: it's common to see $2,000 to $5,000 quotes for a year of catch-up, or hourly billing at $75 to $120 with no cap on the hours. Our price is flat and won&rsquo;t change after cleanup starts.</p>
       <p>A real cleanup is a serious, multi-week project, so we take <strong>three cleanup projects per month</strong>, no exceptions. If this month is spoken for, your written quote stays good for 60 days and you get first claim on the next available month.</p>
       <div class="bundle">🎁 Book your cleanup and start the Essentials or Standard plan together, and your first month of bookkeeping is included.</div>
-      <p class="dim" style="margin-top:14px">Books more than 6 months behind get an honest quote up front, before you commit to anything.</p>
+      <p class="dim mt-14">Books more than 6 months behind get an honest quote up front, before you commit to anything.</p>
     </div>
 
     <div class="refer">
@@ -279,10 +281,10 @@
       <table>
         <thead>
           <tr>
-            <th></th>
-            <th>Do it yourself</th>
-            <th>Hire in-house</th>
-            <th class="us">The Relief Pros</th>
+            <th scope="col"><span class="sr-only">Cost factor</span></th>
+            <th scope="col">Do it yourself</th>
+            <th scope="col">Hire in-house</th>
+            <th class="us" scope="col">The Relief Pros</th>
           </tr>
         </thead>
         <tbody>
@@ -330,7 +332,7 @@
   </div>
 </section>
 
-<section id="services" style="background:#fff">
+<section class="bg-white" id="services">
   <div class="wrap">
     <p class="eyebrow">What you get, every single month</p>
     <h2>Books you can make decisions with.</h2>
@@ -354,19 +356,19 @@
   </div>
 </section>
 
-<section id="how" style="background:var(--soft);border-top:1px solid var(--line)">
+<section class="bg-soft bt-line" id="how">
   <div class="wrap">
     <p class="eyebrow">From "months behind" to "handled"</p>
     <h2>Three steps. About two weeks.</h2>
     <div class="steps">
-      <div class="step"><div class="n">1</div><h4>Reach out</h4><p>Email or call, whichever you prefer. We reply within one business day. No pitch, no pressure, and if we're not the right fit for your business, we'll tell you so.</p></div>
-      <div class="step"><div class="n">2</div><h4>Say yes, even on that first call</h4><p>We confirm your flat price from your accounts and volume, then send the engagement letter and autodraft authorization to e-sign the same day. Not ready? Your written quote stays good for 60 days. No chasing, no pressure.</p></div>
-      <div class="step"><div class="n">3</div><h4>Books by the 15th</h4><p>Reconciled accounts, P&amp;L, and balance sheet, every month. Set your watch by it. Have a question? Email your bookkeeper and get an answer, not a ticket number.</p></div>
+      <div class="step"><div class="n">1</div><h3 class="steph">Reach out</h3><p>Email or call, whichever you prefer. We reply within one business day. No pitch, no pressure, and if we're not the right fit for your business, we'll tell you so.</p></div>
+      <div class="step"><div class="n">2</div><h3 class="steph">Say yes, even on that first call</h3><p>We confirm your flat price from your accounts and volume, then send the engagement letter and autodraft authorization to e-sign the same day. Not ready? Your written quote stays good for 60 days. No chasing, no pressure.</p></div>
+      <div class="step"><div class="n">3</div><h3 class="steph">Books by the 15th</h3><p>Reconciled accounts, P&amp;L, and balance sheet, every month. Set your watch by it. Have a question? Email your bookkeeper and get an answer, not a ticket number.</p></div>
     </div>
   </div>
 </section>
 
-<section class="why" style="background:#fff">
+<section class="why bg-white">
   <div class="wrap">
     <p class="eyebrow">The fine print, in big print</p>
     <h2>Built so hiring us is the least risky thing you do this year.</h2>
@@ -381,12 +383,12 @@
   </div>
 </section>
 
-<section class="about" id="about" style="background:var(--soft)">
+<section class="about bg-soft" id="about">
   <div class="wrap">
     <p class="eyebrow">Who's on your books</p>
     <h2>The person who'll actually do your books.</h2>
     <div class="aboutbox">
-      <img class="initials" src="/sarah-bowen.jpg" alt="Sarah Bowen, bookkeeper and founder of The Relief Pros" width="96" height="96" loading="lazy" decoding="async" style="object-fit:cover">
+      <img class="initials fit-cover" src="/sarah-bowen.jpg" alt="Sarah Bowen, bookkeeper and founder of The Relief Pros" width="96" height="96" loading="lazy" decoding="async">
       <div>
         <h3>Sarah Bowen</h3>
         <p class="cred">MBA, Western Kentucky University &middot; National Society of Leadership and Success &middot; Bachelor of Science in Business Administration, The University of Texas at Dallas</p>
@@ -458,21 +460,22 @@
   <div class="wrap">
     <h2>Stop doing your books at 9&nbsp;p.m.</h2>
     <p>You already know whether you need a bookkeeper. When you're ready, email or call. We reply within one business day, no pitch, no pressure. If we're a fit, your books can be current in about two weeks.</p>
-    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <div class="cta-row cta-center">
       <a class="btn" href="tel:+14697021185">Call 469-702-1185</a>
       <a class="btn ghost" href="mailto:admin@reliefprosbooks.com?subject=Bookkeeping%20inquiry">Email us</a>
     </div>
     <div class="note">Phones answered Monday to Friday, 9 to 5.</div>
-    <div class="note" style="margin-top:8px">Already a client? Use the secure upload link from your welcome email.</div>
+    <div class="note mt-8">Already a client? Use the secure upload link from your welcome email.</div>
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap fx">
     <div>
-      <strong style="color:#fff">The Relief Pros, LLC</strong><br>
+      <strong class="txt-white">The Relief Pros, LLC</strong><br>
       Bookkeeping services &middot; Frisco, Texas &middot; Serving all of Texas<br>
-      <span class="note"><a href="/bookkeeping-for-contractors">For Contractors</a> &middot; <a href="/catch-up-bookkeeping">Catch-Up Bookkeeping</a> &middot; <a href="/texas-bookkeeping-cost">Bookkeeping Cost Guide</a> &middot; <a href="/quickbooks-cleanup-cost">Cleanup Cost Guide</a> &middot; <a href="/texas-franchise-tax">Texas Franchise Tax</a> &middot; <a href="/mckinney-bookkeeping">McKinney</a> &middot; <a href="/prosper-bookkeeping">Prosper</a> &middot; <a href="/celina-bookkeeping">Celina</a> &middot; <a href="/aubrey-bookkeeping">Aubrey</a> &middot; <a href="/little-elm-bookkeeping">Little Elm</a> &middot; <a href="/lake-dallas-bookkeeping">Lake Dallas</a></span>
+      <span class="note"><a href="/bookkeeping-for-contractors">For Contractors</a> &middot; <a href="/catch-up-bookkeeping">Catch-Up Bookkeeping</a> &middot; <a href="/texas-bookkeeping-cost">Bookkeeping Cost Guide</a> &middot; <a href="/quickbooks-cleanup-cost">Cleanup Cost Guide</a> &middot; <a href="/texas-franchise-tax">Texas Franchise Tax</a> &middot; <a href="/mckinney-bookkeeping">McKinney</a> &middot; <a href="/prosper-bookkeeping">Prosper</a> &middot; <a href="/celina-bookkeeping">Celina</a> &middot; <a href="/aubrey-bookkeeping">Aubrey</a> &middot; <a href="/little-elm-bookkeeping">Little Elm</a> &middot; <a href="/lake-dallas-bookkeeping">Lake Dallas</a> &middot; <a href="/privacy">Privacy</a></span>
     </div>
     <div>
       <a href="mailto:admin@reliefprosbooks.com">admin@reliefprosbooks.com</a> &middot; <a href="tel:+14697021185">469-702-1185</a><br>
