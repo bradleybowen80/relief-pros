@@ -80,6 +80,11 @@
       ],
       "destination": "https://www.reliefprosbooks.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/((?!closed$|styles\\.css|logo\\.png|crm).*)",
+      "destination": "/closed",
+      "permanent": false
     }
   ]
 }
